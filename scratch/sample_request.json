@@ -1,0 +1,17 @@
+{
+  "available_days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+  "available_hours_per_day": 3,
+  "break_duration": 10,
+  "session_duration": 45,
+  "start_date": "2026-10-26",
+  "study_start_time": "18:00",
+  "subjects": [
+    {
+      "difficulty": 50,
+      "exam_date": "2026-11-15",
+      "name": "Java",
+      "preparation": 70,
+      "topics": ["OOP", "Inheritance", "Polymorphism"]
+    }
+  ]
+}
